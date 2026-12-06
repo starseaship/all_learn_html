@@ -379,7 +379,8 @@
     "date": "2026-10-25",
     "lessonNumber": null,
     "badges": [],
-    "addedOrder": 52
+    "addedOrder": 52,
+    "hidden": true
   },
   "26aut/ENGLISH/HR_Chapter_3_10_Working_in_My_Family_Bilingual.html": {
     "title": "阅读3.10｜Working in My Family",
@@ -554,9 +555,11 @@
     "course": "阅读",
     "date": "2026-11-25",
     "lessonNumber": null,
+    "addedOrder": 71,
     "badges": [
       "Chapter 1"
-    ]
+    ],
+    "hidden": true
   },
   "26aut/ENGLISH/IR1_Chapter_1_7_Layers_of_Identity_Vocabulary.html": {
     "title": "IR1.7｜Understanding the Layers of Identity",
@@ -566,8 +569,38 @@
     "course": "阅读",
     "date": "2026-12-02",
     "lessonNumber": null,
+    "addedOrder": 72,
     "badges": [
       "1.7"
+    ],
+    "hidden": true
+  },
+  "26aut/ENGLISH/ghost_marriage_speech_practice.html": {
+    "title": "冥婚｜英语演讲听力练习",
+    "description": "人权主题 Ghost Marriages：11页PPT演讲稿，支持全文、单页及逐句朗读，语速调整和高亮跟读。",
+    "subject": "english",
+    "type": "reference",
+    "course": "阅读",
+    "date": "2026-11-23",
+    "lessonNumber": null,
+    "badges": [
+      "人权发表",
+      "听力练习"
+    ],
+    "addedOrder": 70,
+    "hidden": true
+  },
+  "26aut/ENGLISH/IR_Vocabulary_Combined_Chapters.html": {
+    "title": "IR单词｜章节汇总",
+    "description": "",
+    "subject": "english",
+    "type": "vocabulary",
+    "course": "阅读",
+    "date": "2026-12-07",
+    "lessonNumber": null,
+    "badges": [
+      "IR1",
+      "IR1.7"
     ]
   }
 }

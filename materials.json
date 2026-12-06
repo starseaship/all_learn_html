@@ -177,34 +177,6 @@
       ]
     },
     {
-      "path": "26aut/ENGLISH/IR1_Identity_Value_Chapter1_Vocabulary_Review.html",
-      "title": "IR1｜Identity & Value · Ch1",
-      "description": "",
-      "subject": "english",
-      "type": "vocabulary",
-      "course": "阅读",
-      "date": "2026-11-25",
-      "lessonNumber": null,
-      "addedOrder": 71,
-      "badges": [
-        "Chapter 1"
-      ]
-    },
-    {
-      "path": "26aut/ENGLISH/IR1_Chapter_1_7_Layers_of_Identity_Vocabulary.html",
-      "title": "IR1.7｜Understanding the Layers of Identity",
-      "description": "",
-      "subject": "english",
-      "type": "vocabulary",
-      "course": "阅读",
-      "date": "2026-12-02",
-      "lessonNumber": null,
-      "addedOrder": 72,
-      "badges": [
-        "1.7"
-      ]
-    },
-    {
       "path": "26spring/ENGLISH/chapter1_explanatory_paragraphs_review.html",
       "title": "写作第1章",
       "description": "解释说明段落的结构、常见错误与考试题型。",
@@ -657,18 +629,6 @@
       "addedOrder": 51
     },
     {
-      "path": "26aut/ENGLISH/Iceland_Human_Rights_Speech_Practice.html",
-      "title": "冰岛人权演讲",
-      "description": "两分钟英语演讲的断句、连读、语调与跟读练习。",
-      "subject": "english",
-      "type": "reference",
-      "course": "阅读",
-      "date": "2026-10-25",
-      "lessonNumber": null,
-      "badges": [],
-      "addedOrder": 52
-    },
-    {
       "path": "26aut/ENGLISH/The_Area_Rule_Chapter11_P86-92_Bilingual.html",
       "title": "The Area Rule",
       "description": "《Hidden Figures》第11章 P86–92 中英对照。",
@@ -826,19 +786,19 @@
       "addedOrder": 69
     },
     {
-      "path": "26aut/ENGLISH/ghost_marriage_speech_practice.html",
-      "title": "冥婚｜英语演讲听力练习",
-      "description": "人权主题 Ghost Marriages：11页PPT演讲稿，支持全文、单页及逐句朗读，语速调整和高亮跟读。",
+      "path": "26aut/ENGLISH/IR_Vocabulary_Combined_Chapters.html",
+      "title": "IR单词｜章节汇总",
+      "description": "",
       "subject": "english",
-      "type": "reference",
+      "type": "vocabulary",
       "course": "阅读",
-      "date": "2026-11-23",
+      "date": "2026-12-07",
       "lessonNumber": null,
       "badges": [
-        "人权发表",
-        "听力练习"
+        "IR1",
+        "IR1.7"
       ],
-      "addedOrder": 70
+      "addedOrder": 73
     }
   ]
 }
