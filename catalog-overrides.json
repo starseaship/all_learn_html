@@ -627,6 +627,7 @@
     "date": "2026-12-07",
     "lessonNumber": null,
     "badges": [
+      "IV2.2",
       "IV2.8"
     ]
   },
@@ -640,6 +641,19 @@
     "lessonNumber": null,
     "badges": [
       "IV2.8"
+    ],
+    "hidden": true
+  },
+  "26aut/ENGLISH/IV2_2_Discussion_Vocabulary.html": {
+    "title": "IV2.2｜讨论单词",
+    "description": "",
+    "subject": "english",
+    "type": "vocabulary",
+    "course": "讨论",
+    "date": "2026-12-07",
+    "lessonNumber": null,
+    "badges": [
+      "IV2.2"
     ],
     "hidden": true
   }
