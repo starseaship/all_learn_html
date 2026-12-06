@@ -71,7 +71,7 @@ def guess_course(path, kind):
     if "toeic" in text:
         return "TOEIC"
     if kind == "writing":
-        return "英语写作"
+        return "写作"
     if "reading" in text or "阅读" in text or "阅" in text:
         return "阅读"
     if "phonetic" in text:
@@ -114,6 +114,8 @@ def make_item(path, root, overrides):
     for key in item.keys() - {"path"}:
         if key in override:
             item[key] = override[key]
+    if item["course"] == "英语写作":
+        item["course"] = "写作"
     if item["subject"] not in SUBJECTS or item["type"] not in TYPES:
         raise ValueError(f"Invalid classification: {relative}")
     badges = override.get("badges", [])
