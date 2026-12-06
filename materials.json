@@ -643,21 +643,6 @@
       "addedOrder": 54
     },
     {
-      "path": "26aut/HUMAN_RIGHTS/Homeless_Japanese_Speech_Furigana.html",
-      "title": "野宿者｜人权课演讲",
-      "description": "「ホームレスは自己責任か？」约3分钟日语演讲稿，汉字假名标注，按PPT分成5页。可切换假名与调整字号。",
-      "subject": "general",
-      "type": "reference",
-      "course": "人权",
-      "date": "2026-10-28",
-      "lessonNumber": null,
-      "badges": [
-        "日语发表",
-        "假名标注"
-      ],
-      "addedOrder": 58
-    },
-    {
       "path": "26aut/DS5_日语假名_中文翻译.html",
       "title": "数据科学第5回",
       "description": "数据与AI应用技术：图像、文字、语音及人脸识别，机器学习、AI难题与社会影响。35页日语假名标注、中文翻译及原讲义页面。",
