@@ -114,7 +114,7 @@ const viewer = document.getElementById('viewer');
 
 function showUnit(index){
   document.querySelectorAll('#tabs button').forEach((b,i) => b.classList.toggle('active', i === index));
-  viewer.src = units[index].file;
+  viewer.src = units[index].file + '?v=20261207-audio';
 }
 
 units.forEach((u, i) => {

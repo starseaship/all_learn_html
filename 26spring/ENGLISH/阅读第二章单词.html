@@ -311,7 +311,7 @@
   .round-complete h3 { color: var(--gold); font-size: 0.95rem; margin-bottom: 4px; }
   .round-complete p { font-size: 0.8rem; color: var(--text2); font-style: italic; }
 </style>
-</head>
+<style>.reading-speak{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;margin-left:5px;width:36px;height:36px;border:1px solid var(--border,#d4c9b5);border-radius:8px;color:var(--accent,#7965ac);background:var(--card,#fff);cursor:pointer}.reading-speak:focus-visible{outline:2px solid currentColor;outline-offset:2px}.reading-speak svg{pointer-events:none}</style></head>
 <body>
 
 <header>
@@ -605,5 +605,5 @@ function updateStats() {
   document.getElementById('prog-bar').style.width = (totalDone / 26 * 100) + '%';
 }
 </script>
-</body>
+<script>(()=>{const icon="<svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M11 5 6 9H3v6h3l5 4z\"/><path d=\"M15 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12\"/></svg>";function speak(word){if(!('speechSynthesis' in window)){alert('当前浏览器不支持朗读');return;}const u=new SpeechSynthesisUtterance(word);u.lang='en-US';u.rate=.85;window.speechSynthesis.cancel();window.speechSynthesis.speak(u);}for(const cell of document.querySelectorAll("#tab-list tbody tr > td:first-child")){const word=cell.textContent.trim();if(!word||cell.querySelector('.reading-speak'))continue;const btn=document.createElement('button');btn.type='button';btn.className='reading-speak';btn.setAttribute('aria-label','朗读 '+word);btn.innerHTML=icon;btn.addEventListener('click',e=>{e.stopPropagation();speak(word);});cell.append(btn);}})();</script></body>
 </html>
