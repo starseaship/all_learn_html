@@ -1,6 +1,8 @@
 import {SUBJECT_LABELS,COURSE_LABELS,TYPE_LABELS,normalizeCatalog,filterMaterials,sortMaterials} from './material-utils.mjs?v=20261021-1';
 
 const CACHE_KEY = 'zoeStudyArchiveCatalog:v3';
+// Reserved course filters remain visible before their first material is published.
+const RESERVED_COURSES = {'26aut':['讨论']};
 const ui = Object.fromEntries(['collectionTabs','totalCount','subjectCount','subjectChip','controls','filterRow','searchInput','filterToggle','clearFilters','courseFilter','sortSelect','sortDirection','sortDirectionLabel','sortArrow','advancedFilters','subjectFilter','typeFilter','loadStatus','statusMessage','retryButton','errorDetails','errorMessage','resultsInfo','cardGrid','emptyState','emptyMessage','emptyClearButton'].map(id=>[id,document.getElementById(id)]));
 const state = {semester:location.hash.slice(1),subject:'all',type:'all',course:'all',query:'',sort:'added',sortDirection:'desc'};
 let catalog = null;
@@ -67,7 +69,8 @@ function render() {
   const subjects=[...new Set(materials.map(m=>m.subject))].sort();
   if(state.subject!=='all' && !subjects.includes(state.subject)) state.subject='all';
   const subjectMaterials=filterMaterials(materials,{subject:state.subject});
-  const courses=[...new Set(subjectMaterials.map(m=>m.course))].sort((a,b)=>a.localeCompare(b,'zh-CN'));
+  const reserved=state.subject==='all'?(RESERVED_COURSES[state.semester]||[]):[];
+  const courses=[...new Set([...subjectMaterials.map(m=>m.course),...reserved])].sort((a,b)=>a.localeCompare(b,'zh-CN'));
   if(state.course!=='all' && !courses.includes(state.course)) state.course='all';
   const courseMaterials=filterMaterials(subjectMaterials,{course:state.course});
   const types=[...new Set(courseMaterials.map(m=>m.type))].sort();
@@ -136,7 +139,7 @@ function render() {
   }
   ui.cardGrid.append(fragment);
   ui.emptyState.hidden=filtered.length>0;
-  ui.emptyMessage.textContent=materials.length?'没有找到符合条件的资料':'这个分类暂时没有资料';
+  ui.emptyMessage.textContent=(!materials.length||(state.course!=='all'&&!courseMaterials.length))?'这个分类暂时没有资料':'没有找到符合条件的资料';
   ui.emptyClearButton.hidden=!active;
   ui.cardGrid.setAttribute('aria-busy','false');
 }
