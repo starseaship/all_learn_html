@@ -617,5 +617,30 @@
     ],
     "addedOrder": 58,
     "hidden": true
+  },
+  "26aut/ENGLISH/Discussion_Vocabulary_Combined_Chapters.html": {
+    "title": "讨论单词｜章节汇总",
+    "description": "",
+    "subject": "english",
+    "type": "vocabulary",
+    "course": "讨论",
+    "date": "2026-12-07",
+    "lessonNumber": null,
+    "badges": [
+      "IV2.8"
+    ]
+  },
+  "26aut/ENGLISH/IV2_8_Discussion_Vocabulary.html": {
+    "title": "IV2.8｜讨论单词",
+    "description": "",
+    "subject": "english",
+    "type": "vocabulary",
+    "course": "讨论",
+    "date": "2026-12-07",
+    "lessonNumber": null,
+    "badges": [
+      "IV2.8"
+    ],
+    "hidden": true
   }
 }
