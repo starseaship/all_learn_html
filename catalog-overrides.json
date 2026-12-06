@@ -627,8 +627,9 @@
     "date": "2026-12-07",
     "lessonNumber": null,
     "badges": [
-      "IV2.1",
-      "IV2.8"
+      "HR2–4",
+      "IV1–2",
+      "9个单元"
     ]
   },
   "26aut/ENGLISH/IV2_8_Discussion_Vocabulary.html": {
@@ -654,6 +655,97 @@
     "lessonNumber": null,
     "badges": [
       "IV2.1"
+    ],
+    "hidden": true
+  },
+  "26aut/ENGLISH/HR2_1_Discussion_Vocabulary.html": {
+    "title": "HR2.1｜讨论单词",
+    "description": "",
+    "subject": "english",
+    "type": "vocabulary",
+    "course": "讨论",
+    "date": "2026-12-07",
+    "lessonNumber": null,
+    "badges": [
+      "HR2.1"
+    ],
+    "hidden": true
+  },
+  "26aut/ENGLISH/HR3_1_Discussion_Vocabulary.html": {
+    "title": "HR3.1｜讨论单词",
+    "description": "",
+    "subject": "english",
+    "type": "vocabulary",
+    "course": "讨论",
+    "date": "2026-12-07",
+    "lessonNumber": null,
+    "badges": [
+      "HR3.1"
+    ],
+    "hidden": true
+  },
+  "26aut/ENGLISH/HR3_8_Discussion_Vocabulary.html": {
+    "title": "HR3.8｜讨论单词",
+    "description": "",
+    "subject": "english",
+    "type": "vocabulary",
+    "course": "讨论",
+    "date": "2026-12-07",
+    "lessonNumber": null,
+    "badges": [
+      "HR3.8"
+    ],
+    "hidden": true
+  },
+  "26aut/ENGLISH/HR4_1_Discussion_Vocabulary.html": {
+    "title": "HR4.1｜讨论单词",
+    "description": "",
+    "subject": "english",
+    "type": "vocabulary",
+    "course": "讨论",
+    "date": "2026-12-07",
+    "lessonNumber": null,
+    "badges": [
+      "HR4.1"
+    ],
+    "hidden": true
+  },
+  "26aut/ENGLISH/HR4_8_Discussion_Vocabulary.html": {
+    "title": "HR4.8｜讨论单词",
+    "description": "",
+    "subject": "english",
+    "type": "vocabulary",
+    "course": "讨论",
+    "date": "2026-12-07",
+    "lessonNumber": null,
+    "badges": [
+      "HR4.8"
+    ],
+    "hidden": true
+  },
+  "26aut/ENGLISH/IV1_1_Discussion_Vocabulary.html": {
+    "title": "IV1.1｜讨论单词",
+    "description": "",
+    "subject": "english",
+    "type": "vocabulary",
+    "course": "讨论",
+    "date": "2026-12-07",
+    "lessonNumber": null,
+    "badges": [
+      "IV1.1"
+    ],
+    "hidden": true
+  },
+  "26aut/ENGLISH/IV1_8_Discussion_Vocabulary.html": {
+    "title": "IV1.8｜讨论单词",
+    "description": "",
+    "subject": "english",
+    "type": "vocabulary",
+    "course": "讨论",
+    "date": "2026-12-07",
+    "lessonNumber": null,
+    "badges": [
+      "IV1.8"
     ],
     "hidden": true
   }
