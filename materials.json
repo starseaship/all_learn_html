@@ -116,6 +116,20 @@
       "addedOrder": 41
     },
     {
+      "path": "26aut/JAPANESE/japanese_listening_01_02.html",
+      "title": "日语听力精读｜基本问题 01–02",
+      "description": "买鞋与租房情景听力，逐句翻译、重点词汇、语法及易错点练习。",
+      "subject": "japanese",
+      "type": "reference",
+      "course": "日语",
+      "date": "2026-12-10",
+      "lessonNumber": null,
+      "badges": [
+        "基本问题 1–2"
+      ],
+      "addedOrder": 76
+    },
+    {
       "path": "26aut/数据科学第1回_知识点_汉字假名.html",
       "title": "数据科学第1回",
       "description": "数据科学、大数据3V、VUCA、IoT与AI协作流程。",
