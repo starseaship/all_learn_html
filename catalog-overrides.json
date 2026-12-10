@@ -790,5 +790,17 @@
       "IR1.7",
       "3页"
     ]
+  },
+  "26aut/JAPANESE/japanese_listening_01_02.html": {
+    "title": "日语听力精读｜基本问题 01–02",
+    "description": "买鞋与租房情景听力，逐句翻译、重点词汇、语法及易错点练习。",
+    "subject": "japanese",
+    "type": "reference",
+    "course": "日语",
+    "date": "2026-12-10",
+    "lessonNumber": null,
+    "badges": [
+      "基本问题 1–2"
+    ]
   }
 }
