@@ -630,8 +630,8 @@
     "lessonNumber": null,
     "badges": [
       "HR2–4",
-      "IV1–2",
-      "9个单元"
+      "IV1–3",
+      "11个单元"
     ]
   },
   "26aut/ENGLISH/IV2_8_Discussion_Vocabulary.html": {
@@ -802,5 +802,31 @@
     "badges": [
       "基本问题 1–2"
     ]
+  },
+  "26aut/ENGLISH/IV3_1_Discussion_Vocabulary.html": {
+    "title": "IV3.1 · Set A｜讨论单词",
+    "description": "",
+    "subject": "english",
+    "type": "vocabulary",
+    "course": "讨论",
+    "date": "2026-12-11",
+    "lessonNumber": null,
+    "badges": [
+      "IV3.1"
+    ],
+    "hidden": true
+  },
+  "26aut/ENGLISH/IV3_7_Discussion_Vocabulary.html": {
+    "title": "IV3.7 · Set B｜讨论单词",
+    "description": "",
+    "subject": "english",
+    "type": "vocabulary",
+    "course": "讨论",
+    "date": "2026-12-11",
+    "lessonNumber": null,
+    "badges": [
+      "IV3.7"
+    ],
+    "hidden": true
   }
 }
