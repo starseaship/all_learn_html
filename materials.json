@@ -77,33 +77,20 @@
       "addedOrder": 48
     },
     {
-      "path": "26aut/ENGLISH/relative_clauses_complete_guide.html",
-      "title": "定语从句",
-      "description": "关系代词、非限制性从句、介词结构与错题复盘。",
+      "path": "26aut/ENGLISH/Grammar_Knowledge_Combined.html",
+      "title": "语法知识点",
+      "description": "定语从句、副词与倒装，完整讲义及自测。",
       "subject": "english",
       "type": "grammar",
       "course": "语法",
-      "date": "2026-10-19",
+      "date": "2026-12-14",
       "lessonNumber": null,
       "badges": [
         "Unit 14",
-        "Unit 15"
-      ],
-      "addedOrder": 38
-    },
-    {
-      "path": "26aut/ENGLISH/句子副词_焦点副词_否定副词_完整语法笔记.html",
-      "title": "副词",
-      "description": "句子副词、焦点副词、否定副词与倒装。",
-      "subject": "english",
-      "type": "grammar",
-      "course": "英语文法",
-      "date": "2026-10-12",
-      "lessonNumber": 16,
-      "badges": [
+        "Unit 15",
         "Unit 16"
       ],
-      "addedOrder": 39
+      "addedOrder": 38
     },
     {
       "path": "26aut/JAPANESE/abab-adverbs.html",
@@ -687,31 +674,16 @@
       "addedOrder": 60
     },
     {
-      "path": "26aut/ENGLISH/Grammar_Unit16_After_You_Read_AB_Fill_in_the_Blanks.html",
-      "title": "语法选词填空",
-      "description": "Unit 16 A/B 选词填空、自测评分与16个单词的中文释义、搭配和课本例句。",
+      "path": "26aut/ENGLISH/Grammar_Exam_Combined.html",
+      "title": "语法真题",
+      "description": "U14–15 Check Quiz 与 U16 Review / Check Quiz 原题复习。",
       "subject": "english",
       "type": "quiz",
       "course": "语法",
-      "date": "2026-11-01",
-      "lessonNumber": 16,
+      "date": "2026-12-14",
+      "lessonNumber": null,
       "badges": [
-        "Unit 16"
-      ],
-      "addedOrder": 61
-    },
-    {
-      "path": "26aut/ENGLISH/Grammar_Unit16_Review_Check_Quiz_20261102.html",
-      "title": "语法U16｜考试原题",
-      "description": "11月2日Review与Check考试题，含在线作答、自动评分、改错解析及单词发音。",
-      "subject": "english",
-      "type": "quiz",
-      "course": "语法",
-      "date": "2026-11-02",
-      "lessonNumber": 16,
-      "badges": [
-        "Unit 16",
-        "11.2考试"
+        "Unit 14–16"
       ],
       "addedOrder": 64
     },

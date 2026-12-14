@@ -41,7 +41,8 @@
     "badges": [
       "Unit 14",
       "Unit 15"
-    ]
+    ],
+    "hidden": true
   },
   "26aut/ENGLISH/句子副词_焦点副词_否定副词_完整语法笔记.html": {
     "subject": "english",
@@ -53,7 +54,8 @@
     "description": "句子副词、焦点副词、否定副词与倒装。",
     "badges": [
       "Unit 16"
-    ]
+    ],
+    "hidden": true
   },
   "26aut/JAPANESE/abab-adverbs.html": {
     "title": "日语ABAB副词",
@@ -462,7 +464,8 @@
     "lessonNumber": 16,
     "badges": [
       "Unit 16"
-    ]
+    ],
+    "hidden": true
   },
   "26aut/ENGLISH/Grammar_Unit16_Review_Check_Quiz_20261102.html": {
     "title": "语法U16｜考试原题",
@@ -475,7 +478,8 @@
     "badges": [
       "Unit 16",
       "11.2考试"
-    ]
+    ],
+    "hidden": true
   },
   "26aut/ENGLISH/HR_Chapter_4_7_School_Attendance_Comprehension.html": {
     "title": "HR4.7｜Reasons for Lack of School Attendance",
@@ -842,6 +846,46 @@
     "lessonNumber": null,
     "badges": [
       "IR2 Ch2.3"
+    ],
+    "hidden": true
+  },
+  "26aut/ENGLISH/Grammar_Knowledge_Combined.html": {
+    "title": "语法知识点",
+    "description": "定语从句、副词与倒装，完整讲义及自测。",
+    "subject": "english",
+    "type": "grammar",
+    "course": "语法",
+    "date": "2026-12-14",
+    "lessonNumber": null,
+    "badges": [
+      "Unit 14",
+      "Unit 15",
+      "Unit 16"
+    ]
+  },
+  "26aut/ENGLISH/Grammar_Exam_Combined.html": {
+    "title": "语法真题",
+    "description": "U14–15 Check Quiz 与 U16 Review / Check Quiz 原题复习。",
+    "subject": "english",
+    "type": "quiz",
+    "course": "语法",
+    "date": "2026-12-14",
+    "lessonNumber": null,
+    "badges": [
+      "Unit 14–16"
+    ]
+  },
+  "26aut/ENGLISH/Grammar_Unit14_15_Check_Quiz.html": {
+    "title": "U14–15 Check Quiz",
+    "description": "原语法单词中的考试综合题。",
+    "subject": "english",
+    "type": "quiz",
+    "course": "语法",
+    "date": "2026-10-19",
+    "lessonNumber": null,
+    "badges": [
+      "Unit 14",
+      "Unit 15"
     ],
     "hidden": true
   }
