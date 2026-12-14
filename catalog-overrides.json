@@ -602,6 +602,7 @@
       "IR1",
       "IR1.7",
       "IR1 Ch3.3",
+      "IR2 Ch2.3",
       "IR2 Ch3.7"
     ]
   },
@@ -826,6 +827,19 @@
     "lessonNumber": null,
     "badges": [
       "IV3.7"
+    ],
+    "hidden": true
+  },
+  "26aut/ENGLISH/IR2_Chapter_2_3_Sempai_Kohai_Vocabulary.html": {
+    "title": "IR2 Ch2.3｜单词",
+    "description": "",
+    "subject": "english",
+    "type": "vocabulary",
+    "course": "阅读",
+    "date": "2026-12-14",
+    "lessonNumber": null,
+    "badges": [
+      "IR2 Ch2.3"
     ],
     "hidden": true
   }
