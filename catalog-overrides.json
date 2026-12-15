@@ -888,5 +888,18 @@
       "Unit 15"
     ],
     "hidden": true
+  },
+  "26aut/ENGLISH/textbook_ipa_converter.html": {
+    "title": "教材 IPA 转换器",
+    "description": "英文转教材音标，按需加载词库并保存自定义纠错。",
+    "subject": "english",
+    "type": "reference",
+    "course": "发音学",
+    "date": "2026-12-16",
+    "badges": [
+      "IPA",
+      "V1"
+    ],
+    "addedOrder": 77
   }
 }
