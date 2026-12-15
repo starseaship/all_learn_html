@@ -795,7 +795,7 @@
     {
       "path": "26aut/ENGLISH/IR_Reading_Combined_Chapters.html",
       "title": "IR阅读｜综合问答",
-      "description": "IR1 选择题、课后问答与 IR1.7 Model Answers，共23题，中英对照及自测。",
+      "description": "IR1 选择题、课后问答、IR1.7 与 IR2 Ch3.7 L.E.N.S.，共33题，中英对照及自测。",
       "subject": "english",
       "type": "reference",
       "course": "阅读",
@@ -804,7 +804,8 @@
       "badges": [
         "IR1",
         "IR1.7",
-        "3页"
+        "IR2 Ch3.7",
+        "4页"
       ],
       "addedOrder": 75
     },
