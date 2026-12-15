@@ -901,5 +901,18 @@
       "V1"
     ],
     "addedOrder": 77
+  },
+  "26aut/ENGLISH/ipa_knowledge.html": {
+    "title": "IPA 知识点",
+    "description": "Practice 1–10 音标、Lesson 1–8 音节、强势、停顿、语调、LEA 图表。",
+    "subject": "english",
+    "type": "notes",
+    "course": "发音学",
+    "date": "2026-12-16",
+    "lessonNumber": null,
+    "badges": [
+      "IPA",
+      "知识点"
+    ]
   }
 }
