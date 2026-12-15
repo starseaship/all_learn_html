@@ -75,7 +75,7 @@ def guess_course(path, kind):
     if "reading" in text or "阅读" in text or "阅" in text:
         return "阅读"
     if "phonetic" in text:
-        return "发音学"
+        return "发音"
     if kind == "grammar":
         return "英语文法"
     if "english" in text:
