@@ -610,7 +610,7 @@
       "IR1 Ch3.3",
       "IR2 Ch2.3",
       "IR2 Ch2.7",
-      "IR2 Ch3.7"
+      "IR1 Ch3.7"
     ]
   },
   "26aut/HUMAN_RIGHTS/Homeless_Japanese_Speech_Furigana.html": {
@@ -773,7 +773,7 @@
     "hidden": true
   },
   "26aut/ENGLISH/IR2_Chapter_3_7_LENS_Vocabulary.html": {
-    "title": "IR2 Ch3.7｜单词",
+    "title": "IR1 Ch3.7｜单词",
     "description": "",
     "subject": "english",
     "type": "vocabulary",
@@ -781,7 +781,7 @@
     "date": "2026-12-07",
     "lessonNumber": null,
     "badges": [
-      "IR2 Ch3.7"
+      "IR1 Ch3.7"
     ],
     "hidden": true
   },
@@ -799,7 +799,7 @@
       "IR1 Ch3.3",
       "IR2 Ch2.3",
       "IR2 Ch2.7",
-      "IR2 Ch3.7",
+      "IR1 Ch3.7",
       "7页"
     ]
   },
