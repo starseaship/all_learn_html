@@ -797,7 +797,7 @@
     {
       "path": "26aut/ENGLISH/IR_Reading_Combined_Chapters.html",
       "title": "IR阅读｜综合问答",
-      "description": "IR1 与 IR2 阅读综合问答，含 2.3 前后辈关系、2.7 信念与价值观等，共50题，中英对照及自测。",
+      "description": "IR1 与 IR2 阅读综合问答，含 2.3 前后辈关系、2.7 信念与价值观、4.3 伦理学入门等，共56题，中英对照及自测。",
       "subject": "english",
       "type": "reference",
       "course": "阅读",
@@ -810,7 +810,8 @@
         "IR2 Ch2.3",
         "IR2 Ch2.7",
         "IR1 Ch3.7",
-        "7页"
+        "IR2 Ch4.3",
+        "8页"
       ],
       "addedOrder": 75
     },
